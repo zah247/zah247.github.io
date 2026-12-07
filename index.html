@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Zahra Hassanali | Engineering Portfolio
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+  <script defer="" src="script.js">
+  </script>
+ </head>
+ <body>
+  <header>
+   <nav>
+    <a class="brand" href="#home">
+     ZH
+     <span style="color:var(--accent)">
+      .
+     </span>
+    </a>
+    <div>
+     <a href="#about">
+      About
+     </a>
+     <a href="#projects">
+      Projects
+     </a>
+     <a href="#research">
+      Research
+     </a>
+     <a href="#skills">
+      Skills
+     </a>
+     <a href="#contact">
+      Contact
+     </a>
+    </div>
+   </nav>
+  </header>
+  <main>
+   <section class="hero" id="home">
+    <div>
+     <div class="eyebrow">
+      Software engineering / Robotics / Space
+     </div>
+     <h1>
+      Zahra
+      <br/>
+      Hassanali
+      <span style="color:var(--accent)">
+       .
+      </span>
+     </h1>
+     <p class="lead">
+      Building software for intelligent machines and exploring how robotics can extend what is possible on Earth and beyond.
+     </p>
+     <p>
+      Software Engineering student · McMaster University · Ontario, Canada
+     </p>
+     <div class="buttons">
+      <a class="button primary" href="#projects">
+       Explore my projects
+      </a>
+      <a class="button" href="#contact">
+       Get in touch
+      </a>
+     </div>
+    </div>
+    <div class="hero-photo-wrapper">
+     <img alt="Professional headshot" class="hero-photo" fetchpriority="high" height="1536" src="images/zahra-headshot.webp" width="1024"/>
+    </div>
+   </section>
+   <section id="about">
+    <div class="eyebrow">
+     01 / About
+    </div>
+    <h2>
+     Engineering at the intersection of software and hardware.
+    </h2>
+    <p>
+     I'm a Software Engineering student at McMaster University interested in robotics, computer vision, autonomous systems, embedded software and space exploration. I enjoy building systems that connect algorithms with the physical world, from robot simulation and control to experimental hardware.
+    </p>
+    <div class="stats">
+     <div class="stat">
+      <strong>
+       NASA HUNCH
+      </strong>
+      <span>
+       2025 project finalist
+      </span>
+     </div>
+     <div class="stat">
+      <strong>
+       $15,000+
+      </strong>
+      <span>
+       Team sponsorship funding secured
+      </span>
+     </div>
+     <div class="stat">
+      <strong>
+       Canada's first
+      </strong>
+      <span>
+       NASA HUNCH chapter founded
+      </span>
+     </div>
+    </div>
+   </section>
+   <section id="projects">
+    <div class="eyebrow">
+     02 / Selected work
+    </div>
+    <h2>
+     Projects
+    </h2>
+    <div class="grid">
+     <article class="card">
+      <div class="project-gallery">
+       <a aria-label="Enlarge Spherical lunar robot prototype" class="photo-link" href="images/lunar-robot.webp">
+        <img alt="Spherical lunar robot prototype" loading="lazy" src="images/lunar-robot.webp"/>
+       </a>
+       <a aria-label="Enlarge Internal electronics and ESP32-CAM" class="photo-link" href="images/lunar-electronics.webp">
+        <img alt="Internal electronics and ESP32-CAM" loading="lazy" src="images/lunar-electronics.webp"/>
+       </a>
+      </div>
+      <div class="tag">
+       Space robotics / 2024–25
+      </div>
+      <h3>
+       Spherical Lunar Exploration Robot
+      </h3>
+      <p>
+       Developed a spherical rover concept with internal pendulum steering and live video transmission for lunar exploration. Presented as a NASA HUNCH finalist at Johnson Space Center.
+      </p>
+      <div class="chips">
+       <span>
+        Arduino Nano
+       </span>
+       <span>
+        ESP32-CAM
+       </span>
+       <span>
+        3D printing
+       </span>
+      </div>
+      <details>
+       <summary>
+        Technical focus
+       </summary>
+       <p>
+        Motor integration, internal mass-shift steering, embedded camera streaming and custom mechanical mounts.
+       </p>
+      </details>
+     </article>
+     <article class="card">
+      <div class="project-gallery">
+       <a aria-label="Enlarge McMaster Mars Rover team platform" class="photo-link" href="images/mars-rover.webp">
+        <img alt="McMaster Mars Rover team platform" loading="lazy" src="images/mars-rover.webp"/>
+       </a>
+       <a aria-label="Enlarge Rover robotic arm and end effector" class="photo-link" href="images/mars-arm.webp">
+        <img alt="Rover robotic arm and end effector" loading="lazy" src="images/mars-arm.webp"/>
+       </a>
+      </div>
+      <div class="tag">
+       Robotics / In progress
+      </div>
+      <h3>
+       Mars Rover Robotic Arm
+      </h3>
+      <p>
+       Working on robotic arm pose planning and simulation with the McMaster Mars Rover Team.
+      </p>
+      <div class="chips">
+       <span>
+        ROS 2
+       </span>
+       <span>
+        Gazebo
+       </span>
+       <span>
+        URDF
+       </span>
+      </div>
+      <details>
+       <summary>
+        Technical focus
+       </summary>
+       <p>
+        Robot model descriptions, coordinate frames and arm motion planning workflows.
+       </p>
+      </details>
+     </article>
+     <article class="card">
+      <div class="tag">
+       Autonomous systems
+      </div>
+      <h3>
+       Underwater ROV Simulation
+      </h3>
+      <p>
+       Working with underwater robot simulation and camera-based buoy detection for the McMaster Underwater Robotics Team.
+      </p>
+      <div class="chips">
+       <span>
+        ROS 2
+       </span>
+       <span>
+        Gazebo
+       </span>
+       <span>
+        OpenCV
+       </span>
+      </div>
+      <details>
+       <summary>
+        Technical focus
+       </summary>
+       <p>
+        Eight-thruster simulation and HSV-based colour segmentation for visual perception.
+       </p>
+      </details>
+     </article>
+     <article class="card">
+      <div class="tag">
+       Space robotics / 2023–24
+      </div>
+      <h3>
+       ISS Soft Robotic Mobility Arm
+      </h3>
+      <p>
+       Explored soft robotic actuation for mobility in an ISS dusting robot concept through NASA HUNCH.
+      </p>
+      <div class="chips">
+       <span>
+        Soft robotics
+       </span>
+       <span>
+        Prototyping
+       </span>
+       <span>
+        Experimental testing
+       </span>
+      </div>
+     </article>
+     <article class="card">
+      <div class="tag">
+       Systems programming
+      </div>
+      <h3>
+       Circuit Check
+      </h3>
+      <p>
+       Implemented and tested a connection analysis module for a team-built electrical circuit validation tool.
+      </p>
+      <div class="chips">
+       <span>
+        C
+       </span>
+       <span>
+        Unit testing
+       </span>
+       <span>
+        Git
+       </span>
+      </div>
+     </article>
+     <article class="card">
+      <div class="tag">
+       Accessible design
+      </div>
+      <h3>
+       Assistive Ball Launcher
+      </h3>
+      <p>
+       Collaborated on a wheelchair-mounted spring-powered launcher with an ergonomic palm-operated mechanism.
+      </p>
+      <div class="chips">
+       <span>
+        CAD
+       </span>
+       <span>
+        3D printing
+       </span>
+       <span>
+        Mechanical design
+       </span>
+      </div>
+     </article>
+     <article class="card">
+      <div class="tag">
+       Autonomous driving / Research
+      </div>
+      <h3>
+       Driver monitoring &amp; CARLA
+      </h3>
+      <p>
+       Developing a real-time driver-monitoring algorithm using facial landmarks and head-pose estimation, alongside autonomous-driving test scenarios.
+      </p>
+      <div class="chips">
+       <span>
+        Python
+       </span>
+       <span>
+        MediaPipe
+       </span>
+       <span>
+        CARLA
+       </span>
+      </div>
+      <details>
+       <summary>
+        Technical focus
+       </summary>
+       <p>
+        Built 20 test scenarios and investigated point-to-point vehicle routing in CARLA.
+       </p>
+      </details>
+     </article>
+     <article class="card">
+      <div class="tag">
+       Deep-space analogue / In progress
+      </div>
+      <h3>
+       Underwater visual perception
+      </h3>
+      <p>
+       Developing computer vision for an underwater robotic platform.
+      </p>
+      <div class="chips">
+       <span>
+        OpenCV
+       </span>
+       <span>
+        NumPy
+       </span>
+       <span>
+        Python
+       </span>
+      </div>
+      <details>
+       <summary>
+        Technical focus
+       </summary>
+       <p>
+        Working on semantic segmentation, obstacle detection and integration with pathfinding for autonomous navigation.
+       </p>
+      </details>
+     </article>
+    </div>
+   </section>
+   <section id="research">
+    <div class="eyebrow">
+     03 / Experience
+    </div>
+    <h2>
+     Research &amp; engineering
+    </h2>
+    <div class="grid">
+     <article class="card">
+      <div class="tag">
+       University of Toronto Institute for Aerospace Studies
+      </div>
+      <h3>
+       CFD &amp; Propulsion Research
+      </h3>
+      <p>
+       Explored numerical methods, Parker outflow models and computational fluid dynamics using scientific Python.
+      </p>
+     </article>
+     <article class="card">
+      <div class="tag">
+       Toronto Metropolitan University
+      </div>
+      <h3>
+       FRAMES Lab
+      </h3>
+      <p>
+       Documented a Cybodrone mesh workflow using surface reconstruction, lofting, mesh unwrapping and flexible-filament additive manufacturing.
+      </p>
+     </article>
+     <article class="card">
+      <div class="tag">
+       Moon Trades
+      </div>
+      <h3>
+       Lunar Rover Development
+      </h3>
+      <p>
+       Contributed to rover prototyping and investigated mechanical and component integration options.
+      </p>
+     </article>
+     <article class="card">
+      <div class="tag">
+       NASA HUNCH
+      </div>
+      <h3>
+       Founder &amp; Team President
+      </h3>
+      <p>
+       Established a Canadian chapter, led engineering project development and coordinated sponsorship and competition logistics.
+      </p>
+     </article>
+     <article class="card">
+      <div class="tag">
+       UTIAS / 2024
+      </div>
+      <h3>
+       Inverting Parker’s Outflow
+      </h3>
+      <p>
+       Implemented a Python model to estimate coronal temperature using satellite measurements of solar wind speed.
+      </p>
+      <div class="chips">
+       <span>
+        SciPy
+       </span>
+       <span>
+        Pandas
+       </span>
+       <span>
+        Matplotlib
+       </span>
+      </div>
+      <details>
+       <summary>
+        Technical focus
+       </summary>
+       <p>
+        Used SciPy bisection for root finding and BFGS optimization to minimize the difference between observed and predicted speeds.
+       </p>
+      </details>
+     </article>
+     <article class="card">
+      <div class="tag">
+       UTIAS / 2024
+      </div>
+      <h3>
+       Linear Advection Solver
+      </h3>
+      <p>
+       Implemented a one-dimensional finite-difference solver and compared numerical results with analytical solutions.
+      </p>
+      <div class="chips">
+       <span>
+        Python
+       </span>
+       <span>
+        NumPy
+       </span>
+       <span>
+        FTBS
+       </span>
+      </div>
+      <details>
+       <summary>
+        Technical focus
+       </summary>
+       <p>
+        Used Forward Time Backward Space (FTBS), periodic boundary conditions and experiments varying grid size, time and CFL number.
+       </p>
+      </details>
+     </article>
+     <article class="card">
+      <div class="tag">
+       UTIAS / 2024
+      </div>
+      <h3>
+       Global MHD Solar Wind Forecasts
+      </h3>
+      <p>
+       Ran and compared magnetohydrodynamic simulation cases for space weather forecasting.
+      </p>
+      <div class="chips">
+       <span>
+        CFD
+       </span>
+       <span>
+        Tecplot
+       </span>
+       <span>
+        Python
+       </span>
+      </div>
+      <details>
+       <summary>
+        Technical focus
+       </summary>
+       <p>
+        Investigated CFL and mesh resolution, including a case with six adaptive mesh refinement iterations and approximately 18 million cells. Visualized results in Tecplot.
+       </p>
+      </details>
+     </article>
+    </div>
+   </section>
+   <section id="skills">
+    <div class="eyebrow">
+     04 / Toolkit
+    </div>
+    <h2>
+     Technical skills &amp; interests
+    </h2>
+    <div class="grid">
+     <article class="card">
+      <h3>
+       Programming
+      </h3>
+      <div class="chips">
+       <span>
+        Python
+       </span>
+       <span>
+        C / C++
+       </span>
+       <span>
+        Java
+       </span>
+       <span>
+        Bash
+       </span>
+       <span>
+        MATLAB
+       </span>
+      </div>
+     </article>
+     <article class="card">
+      <h3>
+       Robotics &amp; AI
+      </h3>
+      <div class="chips">
+       <span>
+        ROS 2
+       </span>
+       <span>
+        Gazebo
+       </span>
+       <span>
+        URDF
+       </span>
+       <span>
+        OpenCV
+       </span>
+       <span>
+        PyTorch
+       </span>
+       <span>
+        NumPy
+       </span>
+      </div>
+     </article>
+     <article class="card">
+      <h3>
+       Hardware &amp; tools
+      </h3>
+      <div class="chips">
+       <span>
+        Arduino
+       </span>
+       <span>
+        ESP32
+       </span>
+       <span>
+        Fusion 360
+       </span>
+       <span>
+        Linux
+       </span>
+       <span>
+        Git
+       </span>
+       <span>
+        3D printing
+       </span>
+      </div>
+     </article>
+     <article class="card">
+      <h3>
+       What I want to explore
+      </h3>
+      <p>
+       Space robotics, intelligent perception, robotic manipulation, simulation and autonomous navigation.
+      </p>
+     </article>
+    </div>
+   </section>
+   <section id="contact">
+    <div class="eyebrow">
+     05 / Connect
+    </div>
+    <h2>
+     Let's build something.
+    </h2>
+    <p>
+     I'm interested in research collaborations, robotics projects and summer 2027 internship opportunities in software engineering, AI and autonomous systems.
+    </p>
+    
+    <div class="buttons">
+     <a class="button primary" href="mailto:zahrahassanali01@gmail.com">zahrahassanali01@gmail.com</a>
+     <a class="button" href="https://www.linkedin.com/in/zahra-hassanali/">
+      LinkedIn
+     </a>
+    </div>
+   </section>
+  </main>
+  <footer>
+   © 2026 Zahra Hassanali · Engineering portfolio
+  </footer>
+  <dialog aria-label="Project photograph" id="photo-viewer">
+   <button aria-label="Close photograph" class="close-photo" type="button">
+    ×
+   </button>
+   <img alt=""/>
+   <p>
+   </p>
+  </dialog>
+ </body>
+</html>
